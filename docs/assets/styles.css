@@ -362,6 +362,55 @@ a:hover {
   text-align: center;
 }
 
+.ad-slot-sponsor {
+  border-style: solid;
+  border-color: rgba(219, 97, 162, 0.22);
+  background: linear-gradient(90deg, rgba(219, 97, 162, 0.06), rgba(94, 106, 210, 0.06));
+}
+
+.sponsor-inline-row {
+  flex-wrap: wrap;
+  color: #b4bdd0;
+  font-size: 13px;
+}
+
+.btn-sponsor {
+  background: rgba(219, 97, 162, 0.14);
+  border-color: rgba(219, 97, 162, 0.36);
+  color: #f0a6cb;
+}
+
+.btn-sponsor:hover {
+  background: rgba(219, 97, 162, 0.24);
+  border-color: rgba(219, 97, 162, 0.56);
+  color: #ffd0e8;
+}
+
+.support-panel {
+  background: linear-gradient(135deg, rgba(219, 97, 162, 0.08), rgba(94, 106, 210, 0.08));
+  border: 1px solid rgba(219, 97, 162, 0.26);
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.support-panel h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #eef1f7;
+}
+
+.support-panel p {
+  margin: 0;
+  max-width: 600px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
 /* Online Web Studio */
 .studio-card {
   background: var(--bg-card);

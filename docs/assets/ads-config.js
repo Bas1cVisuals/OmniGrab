@@ -1,40 +1,53 @@
 /**
- * OmniGrab Website — Centralized Ad Configuration
+ * OmniGrab Website — Centralized Ad & Sponsor Configuration
  *
- * To activate Google AdSense (or any compatible display network):
- * 1. Set `enabled` to `true`
- * 2. Paste your real AdSense publisher ID (`ca-pub-...`)
- * 3. Paste each numeric ad slot ID created in your AdSense dashboard
- * 4. Uncomment and update your publisher ID inside `docs/ads.txt`
+ * 1) GitHub Sponsors / Community Support:
+ *    Already active in `support` below — update or add `kofi` / `buyMeACoffee` anytime.
  *
- * While `enabled` is `false`, clean non-intrusive sponsor/house placeholders
- * appear so layout stays balanced with zero Cumulative Layout Shift (CLS).
+ * 2) Google AdSense (optional):
+ *    Set `enabled: true`, paste your real `ca-pub-...` publisher ID, fill in the 4 slot IDs,
+ *    and uncomment your publisher line in `docs/ads.txt`.
+ *    While `enabled` is `false`, ad slots show a clean, non-intrusive OmniGrab Sponsor banner
+ *    instead of any developer placeholder text.
  */
 window.OMNIGRAB_ADS = {
   enabled: false,
   provider: "adsense",
   publisherId: "ca-pub-0000000000000000",
-  showPlaceholdersWhenDisabled: true,
+  support: {
+    githubSponsors: "https://github.com/sponsors/Bas1cVisuals",
+    // Optional extras (leave "" to hide):
+    kofi: "",
+    buyMeACoffee: "",
+  },
   slots: {
     heroBanner: {
       id: "0000000001",
-      label: "Sponsored · Top Banner",
+      label: "Support OmniGrab",
       format: "auto",
+      houseTitle: "Keep OmniGrab 100% free & ad-free on Windows and Android",
+      houseCta: "Sponsor on GitHub",
     },
     studioInline: {
       id: "0000000002",
-      label: "Sponsored · In-Tool Banner",
+      label: "Support Development",
       format: "auto",
+      houseTitle: "Love the Online Studio & Desktop App? Back future updates.",
+      houseCta: "Support via GitHub Sponsors",
     },
     midContent: {
       id: "0000000003",
-      label: "Sponsored · Display",
+      label: "Open Source Sponsor",
       format: "auto",
+      houseTitle: "Built independently by BAS1C VISUALS — zero paywalls, zero tracking.",
+      houseCta: "Become a Sponsor",
     },
     footerBanner: {
       id: "0000000004",
-      label: "Sponsored · Footer Banner",
+      label: "Support OmniGrab",
       format: "auto",
+      houseTitle: "Help keep 1,755+ site extractors fast, secure & up to date.",
+      houseCta: "Sponsor on GitHub",
     },
   },
 };

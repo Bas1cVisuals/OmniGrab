@@ -543,20 +543,27 @@
     const slots = document.querySelectorAll(".ad-slot[data-ad-slot]");
 
     if (!cfg.enabled || !cfg.publisherId || cfg.publisherId.includes("0000000000000000")) {
-      if (!cfg.showPlaceholdersWhenDisabled) {
+      const sponsorUrl = (cfg.support && cfg.support.githubSponsors) || "https://github.com/sponsors/Bas1cVisuals";
+      if (!validateUrl(sponsorUrl)) {
         slots.forEach((s) => (s.style.display = "none"));
         return;
       }
       slots.forEach((slotEl) => {
         const key = slotEl.getAttribute("data-ad-slot");
-        const meta = (cfg.slots && cfg.slots[key]) || { label: "Sponsored" };
+        const meta = (cfg.slots && cfg.slots[key]) || {};
         slotEl.innerHTML = "";
-        slotEl.appendChild(el("div", { class: "ad-slot-label", text: meta.label }));
+        slotEl.classList.add("ad-slot-sponsor");
+        slotEl.appendChild(el("div", { class: "ad-slot-label", text: meta.label || "Support OmniGrab" }));
         slotEl.appendChild(
-          el("div", { class: "ad-placeholder-box" }, [
-            "Ad slot ready — configure your AdSense ID inside ",
-            el("code", { style: "color:#8a96ec;", text: "docs/assets/ads-config.js" }),
-            " to monetize.",
+          el("div", { class: "ad-placeholder-box sponsor-inline-row" }, [
+            el("span", { text: meta.houseTitle || "Keep OmniGrab free, fast & open source." }),
+            el("a", {
+              href: sponsorUrl,
+              target: "_blank",
+              rel: "noopener noreferrer sponsored",
+              class: "btn btn-sm btn-sponsor",
+              text: `♥  ${meta.houseCta || "Sponsor on GitHub"}`,
+            }),
           ])
         );
       });
