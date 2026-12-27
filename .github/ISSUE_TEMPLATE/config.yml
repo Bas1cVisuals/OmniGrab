@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Website & Online Studio
+    url: https://omnigrab.bas1cvisuals.online/
+    about: Use the online Link Studio, Batch Extractor, and download the latest builds.
+  - name: Latest Releases & Checksums
+    url: https://github.com/Bas1cVisuals/OmniGrab/releases/latest
+    about: Download Windows Setup.exe, Portable.exe, Android APK & verify SHA-256 hashes.
+  - name: Support OmniGrab on Patreon
+    url: https://www.patreon.com/RiteshBera
+    about: Help keep OmniGrab 100% free, open-source, and ad-free on desktop & mobile.

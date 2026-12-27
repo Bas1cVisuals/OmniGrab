@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a crash, download failure, UI glitch, or security issue.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows Desktop (Setup.exe)
+        - Windows Desktop (Portable EXE)
+        - Android App (APK)
+        - Website / Online Studio
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: OmniGrab Version
+      placeholder: v2.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce. Remember to redact any private tokens or cookies.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console Logs (Optional)
+      render: text

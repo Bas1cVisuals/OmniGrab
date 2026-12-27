@@ -1,0 +1,23 @@
+name: Feature / Site Request
+description: Suggest a new feature, UI improvement, or site fix.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Windows Desktop
+        - Android App
+        - Website / Online Studio
+        - Browser Extension / Integrations
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Describe your idea or requested site
+      description: What problem does it solve and how should it work?
+    validations:
+      required: true

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="OmniGrab — Universal Media Downloader for Windows, Android and Web">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1015" />
+      <stop offset="55%" stop-color="#12161E" />
+      <stop offset="100%" stop-color="#0E121A" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="22%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#5E6AD2" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#5E6AD2" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="84%" cy="82%" r="52%">
+      <stop offset="0%" stop-color="#4B7EB8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#4B7EB8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5E6AD2" />
+      <stop offset="100%" stop-color="#3B6BA5" />
+    </linearGradient>
+    <linearGradient id="titleAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9CA8F7" />
+      <stop offset="100%" stop-color="#76B0DD" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#353F54" />
+      <stop offset="50%" stop-color="#222834" />
+      <stop offset="100%" stop-color="#2D374A" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Base Rounded Card -->
+  <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#grid)" />
+  <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#glow1)" />
+  <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#glow2)" />
+
+  <!-- Top-left Brand Eyebrow -->
+  <g transform="translate(68, 56)">
+    <rect x="0" y="0" width="246" height="30" rx="15" fill="#17231E" stroke="#2D5F4A" stroke-width="1" />
+    <circle cx="17" cy="15" r="4" fill="#42B883" />
+    <text x="29" y="19.5" fill="#70D3A5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">100% FREE · OPEN SOURCE · MIT</text>
+  </g>
+
+  <!-- App Squircle Icon -->
+  <g transform="translate(68, 114)">
+    <rect x="0" y="0" width="88" height="88" rx="22" fill="url(#iconGrad)" />
+    <rect x="2" y="2" width="84" height="84" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5" />
+    <g transform="translate(22, 22)" fill="none" stroke="#F4F6FB" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="22" y1="6" x2="22" y2="28" />
+      <polyline points="12.5,19.5 22,29 31.5,19.5" />
+      <path d="M6.5,31 L6.5,35 C6.5,36.6 7.8,38 9.5,38 L34.5,38 C36.2,38 37.5,36.6 37.5,35 L37.5,31" />
+    </g>
+  </g>
+
+  <!-- Headline -->
+  <text x="180" y="158" fill="#EEF1F7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6">OmniGrab</text>
+  <text x="182" y="196" fill="url(#titleAccent)" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.2">Universal Media Downloader · Windows · Android · Web</text>
+
+  <!-- Tagline -->
+  <text x="68" y="248" fill="#9AA4B7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="18.5" font-weight="400">Download 4K/8K video, lossless FLAC/WAV/MP3, playlists, Reels, subtitles &amp; direct files</text>
+  <text x="68" y="276" fill="#9AA4B7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="18.5" font-weight="400">from 1,755+ websites — offline-first, ad-free inside the apps &amp; security-hardened.</text>
+
+  <!-- Bottom Feature Pills -->
+  <g transform="translate(68, 308)" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="138" height="32" rx="16" fill="#171C26" stroke="#2B3343" />
+    <text x="69" y="20.5" text-anchor="middle" fill="#D5DCE8">1,755+ Sites</text>
+
+    <rect x="150" y="0" width="150" height="32" rx="16" fill="#171C26" stroke="#2B3343" />
+    <text x="225" y="20.5" text-anchor="middle" fill="#D5DCE8">4K / 8K + FLAC</text>
+
+    <rect x="312" y="0" width="174" height="32" rx="16" fill="#171C26" stroke="#2B3343" />
+    <text x="399" y="20.5" text-anchor="middle" fill="#D5DCE8">Quick-Grab Share</text>
+
+    <rect x="498" y="0" width="186" height="32" rx="16" fill="#16211D" stroke="#284A3C" />
+    <text x="591" y="20.5" text-anchor="middle" fill="#6FD2A4">SecurityGuard v2.0</text>
+  </g>
+
+  <!-- Right-side Subtle Version & Platform Card -->
+  <g transform="translate(888, 62)">
+    <rect x="0" y="0" width="244" height="256" rx="16" fill="#131720" fill-opacity="0.86" stroke="#262F40" stroke-width="1.2" />
+    <text x="24" y="34" fill="#6C7689" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">AVAILABLE NOW · v2.0.0</text>
+    <line x1="24" y1="48" x2="220" y2="48" stroke="#222834" stroke-width="1" />
+
+    <!-- Row 1: Windows -->
+    <g transform="translate(24, 68)">
+      <rect x="0" y="0" width="32" height="32" rx="8" fill="#1D2434" stroke="#2F3B54" />
+      <g transform="translate(9, 9)" fill="#9CA8F7">
+        <rect x="0" y="0" width="6.2" height="6.2" rx="1" />
+        <rect x="7.8" y="0" width="6.2" height="6.2" rx="1" />
+        <rect x="0" y="7.8" width="6.2" height="6.2" rx="1" />
+        <rect x="7.8" y="7.8" width="6.2" height="6.2" rx="1" />
+      </g>
+      <text x="44" y="14" fill="#E6EAF2" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Windows 10 / 11</text>
+      <text x="44" y="29" fill="#7D879A" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">Setup.exe &amp; Portable</text>
+    </g>
+
+    <!-- Row 2: Android -->
+    <g transform="translate(24, 122)">
+      <rect x="0" y="0" width="32" height="32" rx="8" fill="#1A2622" stroke="#2B4E40" />
+      <g transform="translate(9, 8)" fill="none" stroke="#5CC997" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="0" width="10" height="16" rx="2" />
+        <line x1="5.5" y1="13" x2="8.5" y2="13" />
+      </g>
+      <text x="44" y="14" fill="#E6EAF2" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Android 7.0+</text>
+      <text x="44" y="29" fill="#7D879A" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">Native Compose APK</text>
+    </g>
+
+    <!-- Row 3: Web -->
+    <g transform="translate(24, 176)">
+      <rect x="0" y="0" width="32" height="32" rx="8" fill="#1C2330" stroke="#2D3B50" />
+      <g transform="translate(8, 8)" fill="none" stroke="#76B0DD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="8" cy="8" r="6.8" />
+        <ellipse cx="8" cy="8" rx="3.1" ry="6.8" />
+        <line x1="1.4" y1="8" x2="14.6" y2="8" />
+      </g>
+      <text x="44" y="14" fill="#E6EAF2" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Online Web Studio</text>
+      <text x="44" y="29" fill="#7D879A" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">omnigrab.bas1cvisuals.online</text>
+    </g>
+
+    <text x="24" y="236" fill="#687285" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11">Built by BAS1C VISUALS · Ritesh Bera</text>
+  </g>
+</svg>
