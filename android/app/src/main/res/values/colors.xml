@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_canvas">#FF0F1115</color>
+    <color name="bg_surface">#FF13161C</color>
+    <color name="accent">#FF5E6AD2</color>
+</resources>

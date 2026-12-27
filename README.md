@@ -14,7 +14,7 @@ Download **4K/8K video**, **lossless audio (FLAC / WAV / MP3 320k / M4A)**, **pl
 [![Engine](https://img.shields.io/badge/engine-yt--dlp%20%2B%20FFmpeg-1F2633?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp)
 [![Security](https://img.shields.io/badge/security-Hardened%20Local-52C290?style=for-the-badge)](#security-architecture)
 
-**[🌐 Official Website & Online Studio](https://bas1cvisuals.github.io/OmniGrab/)** &nbsp;·&nbsp; **[⬇ Download Installer (`Setup.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📦 Portable (`OmniGrab.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📜 Versions](#version-history--releases)**
+**[🌐 Website & Online Studio](https://bas1cvisuals.github.io/OmniGrab/)** &nbsp;·&nbsp; **[🪟 Windows Installer (`Setup.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📦 Portable (`OmniGrab.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[🤖 Android APK (`OmniGrab.apk`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)**
 
 </div>
 
@@ -118,7 +118,14 @@ OmniGrab v2.0.0 was reverse-engineered and audited end-to-end (`omnigrab/securit
 1. Download **`OmniGrab-Portable-v2.0.0.exe`** from **[Releases](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)**.
 2. Double-click to run immediately — no installation needed!
 
-### External Media Binaries (`yt-dlp` & `ffmpeg`)
+### Option 3: Android App (`OmniGrab-Android-v2.0.0.apk`) — Seal Alternative
+1. Download **`OmniGrab-Android-v2.0.0.apk`** from **[Releases](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)**.
+2. Install on Android 7.0+ (includes bundled Python, `yt-dlp`, `FFmpeg`, and `aria2c`).
+3. Share any link from YouTube, Instagram, X, Reddit, or Chrome → **Grab with OmniGrab** launches a floating Quick-Grab bottom sheet for 1-tap background downloads!
+
+**Why OmniGrab Android vs. Seal:** Signature Obsidian/Slate dark UI, floating Quick-Grab Share Sheet, true parallel queue (1–4 concurrent), built-in OkHttp atomic `.part` fallback for direct files, full `SecurityGuard` hardening, and seamless `.txt` batch compatibility with OmniGrab Windows.
+
+### External Media Binaries (`yt-dlp` & `ffmpeg`) — Windows Only
 OmniGrab auto-detects `yt-dlp` and `ffmpeg` from PATH, WinGet links, a local `bin\` folder beside the EXE, or custom paths set in **Settings**. If you don't have them yet, install both cleanly in 1 command:
 
 ```powershell

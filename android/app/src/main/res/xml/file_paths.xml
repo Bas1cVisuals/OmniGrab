@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="downloads" path="Download/OmniGrab/" />
+    <external-path name="external_root" path="Download/" />
+    <files-path name="internal" path="." />
+</paths>

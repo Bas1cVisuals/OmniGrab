@@ -506,6 +506,7 @@
       const assets = Array.isArray(rel.assets) ? rel.assets : [];
       const setup = assets.find((a) => /setup.*\.exe$/i.test(a.name));
       const portable = assets.find((a) => /portable.*\.exe$/i.test(a.name)) || assets.find((a) => /\.exe$/i.test(a.name) && a !== setup);
+      const android = assets.find((a) => /\.apk$/i.test(a.name));
 
       if (setup && validateUrl(setup.browser_download_url)) {
         const mb = (setup.size / (1024 * 1024)).toFixed(1);
@@ -519,6 +520,13 @@
         $("heroPortableBtn").href = portable.browser_download_url;
         $("ctaPortableBtn").href = portable.browser_download_url;
         $("ctaPortableLabel").textContent = `${portable.name} (${mb} MB)`;
+      }
+      if (android && validateUrl(android.browser_download_url)) {
+        const mb = (android.size / (1024 * 1024)).toFixed(1);
+        $("heroAndroidBtn").href = android.browser_download_url;
+        $("heroAndroidLabel").textContent = `Android APK (${mb} MB)`;
+        $("ctaAndroidBtn").href = android.browser_download_url;
+        $("ctaAndroidLabel").textContent = `${android.name} (${mb} MB)`;
       }
       if (rel.html_url && validateUrl(rel.html_url)) {
         $("checksumsLink").href = rel.html_url;
