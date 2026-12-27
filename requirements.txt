@@ -1,0 +1,7 @@
+PySide6>=6.6
+requests>=2.31
+Pillow>=10.0
+
+# External media binaries (already installed on this system via WinGet):
+#   yt-dlp  (winget install yt-dlp.yt-dlp)
+#   ffmpeg  (winget install yt-dlp.FFmpeg)
