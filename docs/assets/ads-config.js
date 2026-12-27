@@ -52,3 +52,14 @@ window.OMNIGRAB_ADS = {
     },
   },
 };
+
+/**
+ * Optional: OmniGrab Web API base URL (powers real 1-click browser downloads
+ * for both Android and Windows visitors when deployed from /server).
+ * Example: "https://omnigrab-web-api.onrender.com"
+ * Leave "" until your backend is deployed; users can still enter their own
+ * endpoint locally inside the "Self-Hosted API & Setup" tab.
+ */
+window.OMNIGRAB_API = {
+  defaultBaseUrl: "",
+};

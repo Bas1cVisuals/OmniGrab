@@ -209,14 +209,15 @@
           <!-- Tab 3: Self-Hosted API & CLI Setup -->
           <div class="tab-panel" id="tab-api">
             <p style="margin-top:0; color:#98a2b3; font-size:13.5px;">
-              GitHub Pages hosts static HTML/CSS/JS with free HTTPS, so server-side <code>yt-dlp</code> processing cannot run on GitHub's servers. If you run your own self-hosted backend API (for example, a FastAPI + <code>yt-dlp</code> service or compatible proxy), enter its HTTPS URL below — stored only in your browser's <code>localStorage</code>.
+              GitHub Pages hosts static HTML/CSS/JS only, so real in-browser downloads on <strong>Android &amp; Windows</strong> need the companion <strong>OmniGrab Web API</strong> (ready-to-deploy <code>FastAPI</code> + <code>yt-dlp</code> + <code>FFmpeg</code> Docker service in <a href="https://github.com/Bas1cVisuals/OmniGrab/tree/main/server" target="_blank" rel="noopener noreferrer"><code>server/</code></a>). Paste your deployed HTTPS base URL below to enable 1-click browser downloads (stored in <code>localStorage</code>), or set <code>defaultBaseUrl</code> in <code>docs/assets/ads-config.js</code> for all visitors.
             </p>
             <div class="input-row">
-              <input id="apiEndpointInput" type="url" class="text-input" placeholder="Optional: https://your-api.example.com/download" />
-              <button id="saveApiBtn" class="btn btn-primary" type="button">Save Endpoint</button>
+              <input id="apiEndpointInput" type="url" class="text-input" placeholder="https://omnigrab-web-api.onrender.com" />
+              <button id="saveApiBtn" class="btn btn-primary" type="button">Save &amp; Connect</button>
+              <button id="testApiBtn" class="btn" type="button">Test</button>
               <button id="clearApiBtn" class="btn" type="button">Clear</button>
             </div>
-            <p id="apiStatusLabel" style="font-size:12px; color:#6c7689; margin:8px 0 18px;">No custom API endpoint configured.</p>
+            <p id="apiStatusLabel" style="font-size:12px; color:#838da0; margin:8px 0 18px;">No Web API endpoint configured — browser mode is running in offline/static mode.</p>
 
             <h3 style="font-size:14.5px; margin:0 0 8px;">Install Local Engines on Windows (1 Command)</h3>
             <div class="cmd-box">
