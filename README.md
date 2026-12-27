@@ -16,7 +16,7 @@ Download **4K/8K video**, **lossless audio (FLAC / WAV / MP3 320k / M4A)**, **pl
 [![Patreon](https://img.shields.io/badge/Patreon-Support%20RiteshBera-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/RiteshBera)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%99%A5%20GitHub%20Sponsors-DB61A2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Bas1cVisuals)
 
-**[🌐 Website & Online Studio](https://bas1cvisuals.github.io/OmniGrab/)** &nbsp;·&nbsp; **[🪟 Windows Installer (`Setup.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📦 Portable (`OmniGrab.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[🤖 Android APK (`OmniGrab.apk`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)**
+**[🌐 Website & Online Studio](https://omnigrab.bas1cvisuals.online/)** &nbsp;·&nbsp; **[🪟 Windows Installer (`Setup.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📦 Portable (`OmniGrab.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[🤖 Android APK (`OmniGrab.apk`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)**
 
 </div>
 

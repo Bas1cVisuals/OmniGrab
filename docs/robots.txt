@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bas1cvisuals.github.io/OmniGrab/sitemap.xml
+Sitemap: https://omnigrab.bas1cvisuals.online/sitemap.xml
