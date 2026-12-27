@@ -61,5 +61,5 @@ window.OMNIGRAB_ADS = {
  * endpoint locally inside the "Self-Hosted API & Setup" tab.
  */
 window.OMNIGRAB_API = {
-  defaultBaseUrl: "",
+  defaultBaseUrl: "https://omnigrab-web-api.onrender.com",
 };
