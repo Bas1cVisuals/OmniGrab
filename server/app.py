@@ -76,6 +76,8 @@ _TIMESTAMP_RE = re.compile(r"^\d{1,3}(?::[0-5]\d){0,2}(?:\.\d{1,3})?$")
 _semaphore = asyncio.Semaphore(MAX_CONCURRENT)
 _rate_buckets: Dict[str, Deque[float]] = defaultdict(deque)
 _active_jobs = 0
+_cached_ytdlp_version: Optional[str] = None
+_cached_ffmpeg_available: Optional[bool] = None
 
 
 # ------------------------------------------------------------------ security helpers
@@ -199,6 +201,9 @@ def detect_ytdlp() -> List[str]:
 
 
 def get_ytdlp_version() -> str:
+    global _cached_ytdlp_version
+    if _cached_ytdlp_version is not None:
+        return _cached_ytdlp_version
     try:
         proc = subprocess.run(
             [*detect_ytdlp(), "--version"],
@@ -207,9 +212,17 @@ def get_ytdlp_version() -> str:
             timeout=10,
             check=False,
         )
-        return (proc.stdout or proc.stderr or "unknown").strip().splitlines()[0]
+        _cached_ytdlp_version = (proc.stdout or proc.stderr or "unknown").strip().splitlines()[0]
     except Exception:
-        return "unavailable"
+        _cached_ytdlp_version = "unavailable"
+    return _cached_ytdlp_version
+
+
+def is_ffmpeg_available() -> bool:
+    global _cached_ffmpeg_available
+    if _cached_ffmpeg_available is None:
+        _cached_ffmpeg_available = shutil.which("ffmpeg") is not None
+    return _cached_ffmpeg_available
 
 
 def cleanup_dir(path: str) -> None:
@@ -342,7 +355,7 @@ def parse_clean_error(stderr: str) -> str:
 
 
 # ------------------------------------------------------------------ routes
-@app.get("/")
+@app.api_route("/", methods=["GET", "HEAD"])
 async def root() -> Dict[str, Any]:
     return {
         "service": "OmniGrab Web API",
@@ -353,13 +366,19 @@ async def root() -> Dict[str, Any]:
     }
 
 
-@app.get("/health")
+@app.on_event("startup")
+async def _warm_versions() -> None:
+    await asyncio.to_thread(get_ytdlp_version)
+    is_ffmpeg_available()
+
+
+@app.api_route("/health", methods=["GET", "HEAD"])
 async def health() -> Dict[str, Any]:
     return {
         "ok": True,
         "version": APP_VERSION,
-        "ytdlp_version": get_ytdlp_version(),
-        "ffmpeg_available": shutil.which("ffmpeg") is not None,
+        "ytdlp_version": _cached_ytdlp_version or "loading",
+        "ffmpeg_available": bool(_cached_ffmpeg_available) if _cached_ffmpeg_available is not None else False,
         "active_jobs": _active_jobs,
         "max_concurrent": MAX_CONCURRENT,
         "max_filesize_mb": MAX_FILESIZE_MB,
