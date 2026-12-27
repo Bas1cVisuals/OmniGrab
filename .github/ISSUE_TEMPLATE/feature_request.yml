@@ -10,7 +10,7 @@ body:
       options:
         - Windows Desktop
         - Android App
-        - Website / Online Studio
+        - Official Website
         - Browser Extension / Integrations
     validations:
       required: true

@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Official Website & Online Studio
+  - name: Official Website
     url: https://omnigrab.bas1cvisuals.online/
-    about: Use the online Link Studio, Batch Extractor, and download the latest builds.
+    about: View screenshots, SHA-256 checksums, and download the latest Windows & Android builds.
   - name: Latest Releases & Checksums
     url: https://github.com/Bas1cVisuals/OmniGrab/releases/latest
     about: Download Windows Setup.exe, Portable.exe, Android APK & verify SHA-256 hashes.

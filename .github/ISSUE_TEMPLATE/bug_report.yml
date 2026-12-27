@@ -11,7 +11,7 @@ body:
         - Windows Desktop (Setup.exe)
         - Windows Desktop (Portable EXE)
         - Android App (APK)
-        - Website / Online Studio
+        - Official Website
     validations:
       required: true
   - type: input

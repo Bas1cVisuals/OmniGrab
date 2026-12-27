@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="OmniGrab — Universal Media Downloader for Windows, Android and Web">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="OmniGrab — Universal Media Downloader for Windows and Android">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0D1015" />
@@ -57,7 +57,7 @@
 
   <!-- Headline -->
   <text x="180" y="158" fill="#EEF1F7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6">OmniGrab</text>
-  <text x="182" y="196" fill="url(#titleAccent)" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.2">Universal Media Downloader · Windows · Android · Web</text>
+  <text x="182" y="196" fill="url(#titleAccent)" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.2">Universal Media Downloader · Windows &amp; Android</text>
 
   <!-- Tagline -->
   <text x="68" y="248" fill="#9AA4B7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="18.5" font-weight="400">Download 4K/8K video, lossless FLAC/WAV/MP3, playlists, Reels, subtitles &amp; direct files</text>
@@ -116,7 +116,7 @@
         <ellipse cx="8" cy="8" rx="3.1" ry="6.8" />
         <line x1="1.4" y1="8" x2="14.6" y2="8" />
       </g>
-      <text x="44" y="14" fill="#E6EAF2" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Online Web Studio</text>
+      <text x="44" y="14" fill="#E6EAF2" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Official Website</text>
       <text x="44" y="29" fill="#7D879A" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">omnigrab.bas1cvisuals.online</text>
     </g>
 

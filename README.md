@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://omnigrab.bas1cvisuals.online/">
-  <img src="docs/assets/github-banner.svg" alt="OmniGrab — Universal Media Downloader for Windows, Android & Web" width="100%" />
+  <img src="docs/assets/github-banner.svg" alt="OmniGrab — Universal Media Downloader for Windows & Android" width="100%" />
 </a>
 
 <br />
@@ -16,10 +16,10 @@
 
 ### One free, offline-first downloader ecosystem — built with **zero ads inside the apps**, **zero tracking**, and **hardened local security**.
 
-| 🪟 Windows Installer | 📦 Windows Portable | 🤖 Android App | 🌐 Online Studio |
+| 🪟 Windows Installer | 📦 Windows Portable | 🤖 Android App | 🌍 Official Website |
 | :---: | :---: | :---: | :---: |
 | **[Setup.exe (60 MB)](https://github.com/Bas1cVisuals/OmniGrab/releases/download/v2.0.0/OmniGrab-Setup-v2.0.0.exe)** | **[Portable.exe (58 MB)](https://github.com/Bas1cVisuals/OmniGrab/releases/download/v2.0.0/OmniGrab-Portable-v2.0.0.exe)** | **[Android APK (120 MB)](https://github.com/Bas1cVisuals/OmniGrab/releases/download/v2.0.0/OmniGrab-Android-v2.0.0.apk)** | **[Open Website →](https://omnigrab.bas1cvisuals.online/)** |
-| *Recommended · Win 10/11* | *No install required* | *Android 7.0+ · Share Sheet* | *Analyzer & Batch Tool* |
+| *Recommended · Win 10/11* | *No install required* | *Android 7.0+ · Share Sheet* | *Downloads &amp; Docs* |
 
 <sub>🔐 Verify every download with <a href="https://github.com/Bas1cVisuals/OmniGrab/releases/latest">SHA-256 Checksums</a> · Built under <strong>BAS1C VISUALS</strong> by Ritesh Bera</sub>
 
@@ -77,20 +77,20 @@
 
 ---
 
-## 🌐 One Ecosystem — Pick Your Platform
+## 🌐 Native Software Only — Pick Your Platform
 
-| Capability | 🪟 Windows App | 🤖 Android App | 🌐 Web Studio |
-| :--- | :---: | :---: | :---: |
-| **4K / 8K Video + FLAC / MP3 320k** | ✅ | ✅ | Command Gen |
-| **1,755+ Sites (`yt-dlp` + `FFmpeg`)** | ✅ Local | ✅ Bundled | Command Gen |
-| **Direct HTTP File Downloads** | ✅ Atomic `.part` | ✅ Atomic `.part` | ✅ Direct |
-| **Floating Quick-Grab Share Sheet** | Drag & Drop | ✅ One-Tap Sheet | — |
-| **Parallel Download Queue** | ✅ `1–8` jobs | ✅ `1–4` jobs | — |
-| **Batch URL Extractor (`.txt`)** | ✅ Up to 500 | ✅ Up to 200 | ✅ Up to 500 |
-| **Clip Trim (`Start → End`)** | ✅ | ✅ | ✅ |
-| **SponsorBlock & Subtitles** | ✅ | ✅ | ✅ |
-| **`SecurityGuard` Hardening** | ✅ | ✅ | ✅ |
-| **Ads Inside App** | **None** | **None** | Optional Web Ads |
+| Capability | 🪟 Windows App | 🤖 Android App |
+| :--- | :---: | :---: |
+| **4K / 8K Video + FLAC / MP3 320k** | ✅ | ✅ |
+| **1,755+ Sites (`yt-dlp` + `FFmpeg`)** | ✅ Local | ✅ Bundled |
+| **Direct HTTP File Downloads** | ✅ Atomic `.part` | ✅ Atomic `.part` |
+| **Floating Quick-Grab Share Sheet** | Drag &amp; Drop | ✅ One-Tap Sheet |
+| **Parallel Download Queue** | ✅ `1–8` jobs | ✅ `1–4` jobs |
+| **Batch URL Extractor (`.txt`)** | ✅ Up to 500 | ✅ Up to 200 |
+| **Clip Trim (`Start → End`)** | ✅ | ✅ |
+| **SponsorBlock &amp; Subtitles** | ✅ | ✅ |
+| **`SecurityGuard` Hardening** | ✅ | ✅ |
+| **Ads Inside App** | **None** | **None** |
 
 ---
 
@@ -137,7 +137,7 @@ flowchart LR
 | :--- | :---: | :---: | :---: |
 | **Price & License** | **$0 Forever (MIT)** | Subscriptions / Trial Caps | Free (GPL) |
 | **App Ads & Trackers** | **Zero** | Heavy pop-ups & adware | Zero |
-| **Windows + Android + Web** | **All 3 Unified** | Windows-only or Web-only | Android-only |
+| **Windows + Android Apps** | **Both Native &amp; Unified** | Windows-only or Web-only | Android-only |
 | **Max Quality & Audio** | **4K / 8K + FLAC / WAV** | Locked to 720p / low MP3 | 4K + Audio |
 | **Floating Quick-Grab Sheet** | **✅ Yes (Android)** | No | Opens full app |
 | **True Parallel Queue** | **✅ Yes (`1–8` Win / `1–4` And)** | Paid tier | Mostly sequential |
@@ -150,7 +150,7 @@ flowchart LR
 
 | Version | Status | Summary |
 | :--- | :---: | :--- |
-| **[v2.0.0](https://github.com/Bas1cVisuals/OmniGrab/releases/tag/v2.0.0)** | **Latest** | Security hardening (`SecurityGuard`), crisp vector UI overhaul, **Windows `Setup.exe` & `Portable.exe`**, **Native Android APK**, and live **GitHub Pages Online Studio** at `omnigrab.bas1cvisuals.online`. |
+| **[v2.0.0](https://github.com/Bas1cVisuals/OmniGrab/releases/tag/v2.0.0)** | **Latest** | Security hardening (`SecurityGuard`), crisp vector UI overhaul, **Windows `Setup.exe` &amp; `Portable.exe`**, **Native Android APK**, and official download site at `omnigrab.bas1cvisuals.online`. |
 | **[v1.0.0](https://github.com/Bas1cVisuals/OmniGrab/releases/tag/v1.0.0)** | Historical | Initial PySide6 Windows release with `yt-dlp` + `FFmpeg`, 1,755+ sites, presets, batch add, trim, cookies, history & 1-click updater. |
 | **v2.1.0** | *Planned* | Chrome/Edge/Firefox 1-click extension, Windows system tray & completion notifications, slim signed ARM64 APK. |
 | **v2.2.0** | *Planned* | Persistent queue resume across restarts, scheduled downloads & watch-folder `.txt` auto-import. |

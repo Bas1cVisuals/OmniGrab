@@ -33,7 +33,7 @@ window.OMNIGRAB_ADS = {
       id: "0000000002",
       label: "Support Development",
       format: "auto",
-      houseTitle: "Love the Online Studio & Desktop App? Back future updates.",
+      houseTitle: "Love the Windows & Android Apps? Back future updates.",
       houseCta: "Join on Patreon",
     },
     midContent: {
@@ -51,15 +51,4 @@ window.OMNIGRAB_ADS = {
       houseCta: "Support on Patreon",
     },
   },
-};
-
-/**
- * Optional: OmniGrab Web API base URL (powers real 1-click browser downloads
- * for both Android and Windows visitors when deployed from /server).
- * Example: "https://omnigrab-web-api.onrender.com"
- * Leave "" until your backend is deployed; users can still enter their own
- * endpoint locally inside the "Self-Hosted API & Setup" tab.
- */
-window.OMNIGRAB_API = {
-  defaultBaseUrl: "https://omnigrab-web-api.onrender.com",
 };
