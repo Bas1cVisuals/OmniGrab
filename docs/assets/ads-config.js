@@ -15,6 +15,7 @@ window.OMNIGRAB_ADS = {
   provider: "adsense",
   publisherId: "ca-pub-0000000000000000",
   support: {
+    patreon: "https://www.patreon.com/RiteshBera",
     githubSponsors: "https://github.com/sponsors/Bas1cVisuals",
     // Optional extras (leave "" to hide):
     kofi: "",
@@ -26,28 +27,28 @@ window.OMNIGRAB_ADS = {
       label: "Support OmniGrab",
       format: "auto",
       houseTitle: "Keep OmniGrab 100% free & ad-free on Windows and Android",
-      houseCta: "Sponsor on GitHub",
+      houseCta: "Support on Patreon",
     },
     studioInline: {
       id: "0000000002",
       label: "Support Development",
       format: "auto",
       houseTitle: "Love the Online Studio & Desktop App? Back future updates.",
-      houseCta: "Support via GitHub Sponsors",
+      houseCta: "Join on Patreon",
     },
     midContent: {
       id: "0000000003",
-      label: "Open Source Sponsor",
+      label: "Community Sponsor",
       format: "auto",
       houseTitle: "Built independently by BAS1C VISUALS — zero paywalls, zero tracking.",
-      houseCta: "Become a Sponsor",
+      houseCta: "Become a Patron",
     },
     footerBanner: {
       id: "0000000004",
       label: "Support OmniGrab",
       format: "auto",
       houseTitle: "Help keep 1,755+ site extractors fast, secure & up to date.",
-      houseCta: "Sponsor on GitHub",
+      houseCta: "Support on Patreon",
     },
   },
 };

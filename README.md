@@ -13,6 +13,7 @@ Download **4K/8K video**, **lossless audio (FLAC / WAV / MP3 320k / M4A)**, **pl
 [![License](https://img.shields.io/badge/license-MIT%20(Free%20Forever)-42B883?style=for-the-badge)](LICENSE)
 [![Engine](https://img.shields.io/badge/engine-yt--dlp%20%2B%20FFmpeg-1F2633?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp)
 [![Security](https://img.shields.io/badge/security-Hardened%20Local-52C290?style=for-the-badge)](#security-architecture)
+[![Patreon](https://img.shields.io/badge/Patreon-Support%20RiteshBera-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/RiteshBera)
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%99%A5%20GitHub%20Sponsors-DB61A2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Bas1cVisuals)
 
 **[🌐 Website & Online Studio](https://bas1cvisuals.github.io/OmniGrab/)** &nbsp;·&nbsp; **[🪟 Windows Installer (`Setup.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📦 Portable (`OmniGrab.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[🤖 Android APK (`OmniGrab.apk`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)**
@@ -208,6 +209,7 @@ OmniGrab/
 ## Support OmniGrab
 
 OmniGrab is **100% free, open-source, and ad-free** on Windows and Android. If it saves you time or helps your workflow:
+- **[♥ Support on Patreon (RiteshBera)](https://www.patreon.com/RiteshBera)**
 - **[♥ Sponsor @Bas1cVisuals on GitHub Sponsors](https://github.com/sponsors/Bas1cVisuals)**
 - **Star the repo** so more people discover free, privacy-respecting tools
 

@@ -543,7 +543,8 @@
     const slots = document.querySelectorAll(".ad-slot[data-ad-slot]");
 
     if (!cfg.enabled || !cfg.publisherId || cfg.publisherId.includes("0000000000000000")) {
-      const sponsorUrl = (cfg.support && cfg.support.githubSponsors) || "https://github.com/sponsors/Bas1cVisuals";
+      const supportCfg = cfg.support || {};
+      const sponsorUrl = supportCfg.patreon || supportCfg.githubSponsors || "https://www.patreon.com/RiteshBera";
       if (!validateUrl(sponsorUrl)) {
         slots.forEach((s) => (s.style.display = "none"));
         return;
@@ -562,7 +563,7 @@
               target: "_blank",
               rel: "noopener noreferrer sponsored",
               class: "btn btn-sm btn-sponsor",
-              text: `♥  ${meta.houseCta || "Sponsor on GitHub"}`,
+              text: `♥  ${meta.houseCta || "Support on Patreon"}`,
             }),
           ])
         );
