@@ -14,7 +14,7 @@ Download **4K/8K video**, **lossless audio (FLAC / WAV / MP3 320k / M4A)**, **pl
 [![Engine](https://img.shields.io/badge/engine-yt--dlp%20%2B%20FFmpeg-1F2633?style=for-the-badge)](https://github.com/yt-dlp/yt-dlp)
 [![Security](https://img.shields.io/badge/security-Hardened%20Local-52C290?style=for-the-badge)](#security-architecture)
 
-**[⬇ Download Installer (`Setup.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📦 Download Portable (`OmniGrab.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📜 Version History](#version-history--releases)** &nbsp;·&nbsp; **[🛡 Security Architecture](#security-architecture)**
+**[🌐 Official Website & Online Studio](https://bas1cvisuals.github.io/OmniGrab/)** &nbsp;·&nbsp; **[⬇ Download Installer (`Setup.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📦 Portable (`OmniGrab.exe`)](https://github.com/Bas1cVisuals/OmniGrab/releases/latest)** &nbsp;·&nbsp; **[📜 Versions](#version-history--releases)**
 
 </div>
 
